@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hit&blow</title>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <section id="intro">
+      <section id="text">
+        <h1>「hit & blow」とは？</h1>
+        <p>ヒット・アンド・ブローは、相手の数字を推理しながら<br>「数字も位置も正しい＝ヒット」<br>「数字は正しいが位置が違う＝ブロー」<br>で判定する数当てゲームです。</p>
+      </section>
+    </section>
+
+    <section id="ru-ru">ルール説明
+      <section data-aos="zoom-up" data-aos-delay="300">
+        <h2>①予想する</h2>
+        <p>プレイヤーが数字の並びを予想して宣言します。</p>
+      </section>
+
+      <section data-aos="zoom-up" data-aos-delay="600">
+        <h2>②判定を受ける</h2>
+        <p>出題者がヒットとブローの数を伝えます。</p>
+      </section>
+
+      <section data-aos="zoom-up" data-aos-delay="900">
+        <h2>③推理して修正する</h2>
+        <p>ヒントをもとに数字や位置を考え直します。</p>
+      </section>
+
+      <section data-aos="zoom-up" data-aos-delay="1200">
+        <h2>④正解まで繰り返す</h2>
+        <p>すべてヒットになるまで予想と判定を繰り返します。</p>
+      </section>
+    </section>
+
+
+
+    <section id="game">
+      <h1>プレイしてみよう！</h1>
+      <button id="btn">Start!!</button>
+      <section id="game_space">
+
+        <h1 id=computer_answer>???</h1>
+
+        <div id="inout">
+          <input type="text" placeholder="例：237" id="input_answer">
+        <button id="enter">答えはこれだ！</button>
+        </div>
+
+        <div>
+          <p id=now>hit : h | blow : b</p>
+          <p id=kaisuu>試行回数：n</p>
+        </div>
+        
+      </section>
+
+
+
+
+    </section>
+
+
+  </main>
+  <footer>ありがとうございました</footer>
+  <script src="main.js"></script>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+</body>
+
+</html>
